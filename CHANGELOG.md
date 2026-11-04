@@ -2,6 +2,7 @@
 
 ## 1.0.7 - 2026-11-04
 
+- Refresh the published JSON5 and emoji aliases to version 1.0.2.
 - Update the development dependency closure and use patched Node.js for release and security gates.
 - Preserve historical runtime and TypeScript compatibility checks.
 
