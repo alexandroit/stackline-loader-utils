@@ -10,7 +10,7 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/loader-utils/)** | **[npm](https://www.npmjs.com/package/@stackline/loader-utils)** | **[Issues](https://github.com/alexandroit/stackline-loader-utils/issues)** | **[Repository](https://github.com/alexandroit/stackline-loader-utils)**
 
-**Current package version:** `1.0.6`
+**Current package version:** `1.0.8`
 
 ---
 
@@ -38,7 +38,7 @@ This is an independent fork and is not affiliated with webpack or the JS Foundat
 
 | Item | Value |
 | --- | --- |
-| Package | `@stackline/loader-utils@1.0.6` |
+| Package | `@stackline/loader-utils@1.0.8` |
 | Node.js runtime | `>=12.13.0` |
 | CommonJS / primary entry | `./lib/index.js` |
 | Type declarations | `./index.d.ts` |

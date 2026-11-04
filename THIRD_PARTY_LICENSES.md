@@ -1,6 +1,6 @@
 # Third-Party Licenses
 
-Current direct installations use `emojis-list: npm:@stackline/emojis-list@1.0.3` and `json5: npm:@stackline/json5@1.0.3`. Their upstream origins and original MIT license texts are documented below; see [DEPENDENCY_UPDATES.md](DEPENDENCY_UPDATES.md) for release evidence. The original license filenames are retained as attribution to those baselines.
+Current direct installations use `emojis-list: npm:@stackline/emojis-list@1.0.5` and `json5: npm:@stackline/json5@1.0.5`. Their upstream origins and original MIT license texts are documented below; see [DEPENDENCY_UPDATES.md](DEPENDENCY_UPDATES.md) for release evidence. The original license filenames are retained as attribution to those baselines.
 
 ## Production Dependencies
 
