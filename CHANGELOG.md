@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.7 - 2026-11-04
+
+- Update the development dependency closure and use patched Node.js for release and security gates.
+- Preserve historical runtime and TypeScript compatibility checks.
+
 ## 1.0.4 - 2026-09-28
 
 - Pin verified Stackline maintenance forks under the existing dependency import names; see `DEPENDENCY_UPDATES.md`.
