@@ -74,8 +74,8 @@
     "access": "public"
   },
   "dependencies": {
-    "emojis-list": "npm:@stackline/emojis-list@1.0.2",
-    "json5": "npm:@stackline/json5@1.0.2"
+    "emojis-list": "npm:@stackline/emojis-list@1.0.3",
+    "json5": "npm:@stackline/json5@1.0.3"
   },
   "devDependencies": {
     "@arethetypeswrong/cli": "0.18.5",
